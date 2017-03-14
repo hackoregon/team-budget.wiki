@@ -27,3 +27,5 @@ Someone who has not been given privileges to commit in the repository can still 
 5. In truly urgent cases, committers can do the merge without waiting for approval from anyone else. Do not abuse this privilege.
 
 6. After someone has had a couple of pull requests accepted, give them committer privileges, so the list of committers keeps growing, usually very quickly.
+
+7. After pull request has passed Travis. On code review tab, check approve box and add comment 
