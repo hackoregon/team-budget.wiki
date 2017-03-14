@@ -26,4 +26,5 @@ Issues discussed:
 - Case-insensitive values.
   - Fixed in [Pull Request #59](https://github.com/hackoregon/team-budget/pull/59) by appending "__iexact" to the key name, so that query parameter values are matched case-insensitive, e.g. query parameter `bureau_name=PORTLAND WATER BUREAU` will match "Portland Water Bureau" as a value in the database.
 - Develop against local database.
-  - Discussed how to use `project_config.py` to specify database to be used in developer's local environment.
+  - Explained how to use `project_config.py` to specify database to be used in developer's local environment.
+  - Current process with `project_config.py` might change. See [Issue #38](https://github.com/hackoregon/team-budget/issues/38).
