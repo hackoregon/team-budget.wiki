@@ -2,19 +2,20 @@ Issues discussed:
 - Support for Docker on Windows?
   - No, devops not providing that support.
 - [MVP](https://docs.google.com/document/d/1BPNv1IE-8u1VX7fxwlPwxovIqZVtfRRqrjUCoOIlwOI/edit) has changed.
-  - Card "Delta sankey diagram" is highest priority. [Data is already available `history` endpoint in web service, which is not deployed publicly yet, but is working in local dev environments.]
-  - Card "Service Area Budgets" is stretch goal. [Data is already available `history` endpoint in web service, which is not deployed publicly yet, but is working in local dev environments.]
-  - Card "Budget Map" is lowest priority. [Hack Oregon's Budget Team does not have any data to support this yet.]
+  - Card "Delta sankey diagram" is highest priority. [Data is already available from `history` endpoint in web service, which is not deployed publicly yet, but is working in local dev environments.]
+  - Card "Service Area Budgets" is stretch goal. [Data is already available from `history` endpoint in web service, which is not deployed publicly yet, but is working in local dev environments.]
+  - Card "Budget Map" is lowest priority. [Hack Oregon's Budget Team does not have any data to support this functionality yet.]
 - Tests for Docker on Travis?
-- Code/value lists for historical data; to be delivered from the web service.
+- Code/value lists for historical data.
   - For example, to support dropdown menus in the UI, such as a list of Service Areas or a list of Bureaus.
+  - To be delivered from the web service, not hard-coded in the UI.
   - Designed a new db table to hold these values.
   - Data is available in [Hack Oregon hx budget data ASV2.xlsx](https://drive.google.com/open?id=0B7CgmR-dA_1KV2p6MzRaenM1VHc).
   - Implementation will start this week.
 - Turn off Django's default 'POST' functionality in web services.
   - Fixed in [Pull Request #59](https://github.com/hackoregon/team-budget/pull/59) by subclassing from `ListAPIView`.
 - Simplified API.
-  - Removed out-dated, alternative implementations.
+  - Removed out-dated, alternative, redundant implementations.
   - Merged [Pull Request #59](https://github.com/hackoregon/team-budget/pull/59).
   - Closed [Issue #43](https://github.com/hackoregon/team-budget/issues/43).
   - Closed [Issue #49](https://github.com/hackoregon/team-budget/issues/49).
