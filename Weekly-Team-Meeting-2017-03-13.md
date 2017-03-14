@@ -1,0 +1,28 @@
+Issues discussed:
+- Support for Docker on Windows?
+  - No, devops not providing that support.
+- [MVP](https://docs.google.com/document/d/1BPNv1IE-8u1VX7fxwlPwxovIqZVtfRRqrjUCoOIlwOI/edit) has changed.
+  - Card "Delta sankey diagram" is highest priority. [Data is already available `history` endpoint in web service, which is not deployed publicly yet, but is working in local dev environments.]
+  - Card "Service Area Budgets" is stretch goal. [Data is already available `history` endpoint in web service, which is not deployed publicly yet, but is working in local dev environments.]
+  - Card "Budget Map" is lowest priority. [Hack Oregon's Budget Team does not have any data to support this yet.]
+- Tests for Docker on Travis?
+- Code/value lists for historical data; to be delivered from the web service.
+  - For example, to support dropdown menus in the UI, such as a list of Service Areas or a list of Bureaus.
+  - Designed a new db table to hold these values.
+  - Data is available in [Hack Oregon hx budget data ASV2.xlsx](https://drive.google.com/open?id=0B7CgmR-dA_1KV2p6MzRaenM1VHc).
+  - Implementation will start this week.
+- Turn off Django's default 'POST' functionality in web services.
+  - Fixed in [Pull Request #59](https://github.com/hackoregon/team-budget/pull/59) by subclassing from `ListAPIView`.
+- Simplified API.
+  - Removed out-dated, alternative implementations.
+  - Merged [Pull Request #59](https://github.com/hackoregon/team-budget/pull/59).
+  - Closed [Issue #43](https://github.com/hackoregon/team-budget/issues/43).
+  - Closed [Issue #49](https://github.com/hackoregon/team-budget/issues/49).
+- Historical Data.
+  - Extracted data [Hack Oregon hx budget data ASV2.xlsx](https://drive.google.com/open?id=0B7CgmR-dA_1KV2p6MzRaenM1VHc) has been transformed and loaded into PostgreSQL running in AWS EC2 instance. 
+  - Merged [Pull Request #60](https://github.com/hackoregon/team-budget/pull/60), which implemented a `/history` endpoint.
+  - Closed [Issue #19](https://github.com/hackoregon/team-budget/issues/19).
+- Case-insensitive values.
+  - Fixed in [Pull Request #59](https://github.com/hackoregon/team-budget/pull/59) by appending "__iexact" to the key name, so that query parameter values are matched case-insensitive, e.g. query parameter `bureau_name=PORTLAND WATER BUREAU` will match "Portland Water Bureau" as a value in the database.
+- Develop against local database.
+  - Discussed how to use `project_config.py` to specify database to be used in developer's local environment.
