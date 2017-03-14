@@ -1,6 +1,7 @@
 Issues discussed:
 - Support for Docker on Windows?
-  - No, devops not providing that support.
+  - No, devops not providing that support (yet?).
+  - But [Issue #39](https://github.com/hackoregon/team-budget/issues/39) is still open.
 - [MVP](https://docs.google.com/document/d/1BPNv1IE-8u1VX7fxwlPwxovIqZVtfRRqrjUCoOIlwOI/edit) has changed.
   - Card "Delta sankey diagram" is highest priority. [Data is already available from `history` endpoint in web service, which is not deployed publicly yet, but is working in local dev environments.]
   - Card "Service Area Budgets" is stretch goal. [Data is already available from `history` endpoint in web service, which is not deployed publicly yet, but is working in local dev environments.]
