@@ -16,13 +16,13 @@ Someone who has not been given privileges to commit in the repository can still 
 
     b. **Contributors** can still create a pull request, but they need to fork the repository, create the "feature branch" on their fork, and then create a pull request. [GitHub documentation](https://help.github.com/categories/collaborating-with-issues-and-pull-requests/) provides a good explanation of this process.
 
-4. After a PR has passed Travis tests it can be reviewed by **committers**.  Go to the **Files changed** tab of the PR page, click the **Review changes** button:
+4. After a PR has passed Travis tests it can be reviewed by **committers**.  Go to the **Files changed** tab of the PR page and click the **Review changes** button:
 
     a. If the code looks like an acceptable change, select the Approve option and add a comment.
 
     b. If you believe improvements can be made to the code, select the **Request changes** option and explain what changes you believe are needed and why.
 
-    c. If you do not feel comfortable making a decisive judgement of the code, select the Comment option and submit your thoughts to richen the conversation.
+    c. If you do not feel comfortable making a decisive judgement of the code, select the **Comment** option and submit your thoughts to richen the conversation.
 
 5. After one (1) **committer** approves the request, the pull request may be merged.
 
