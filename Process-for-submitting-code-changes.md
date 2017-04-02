@@ -22,7 +22,7 @@ Someone who has not been given privileges to commit in the repository can still 
 
     b. If you believe improvements can be made to the code, select the **Request changes** option and explain what changes you believe are needed and why.
 
-    c. If you do not feel comfortable making a decisive judgement of the code, select the **Comment** option and submit your thoughts to richen the conversation.
+    c. If you do not feel comfortable making a decisive judgement of the code, select the **Comment** option and submit your thoughts to enrich the conversation. _Everyone_ is welcome to ask questions and make comments.
 
 5. After one (1) **committer** approves the request, the pull request may be merged.
 
