@@ -11,6 +11,7 @@ Welcome to the wiki for [Hack Oregon](http://www.hackoregon.org/)'s Portland Bud
   * [team-budget-frontend](https://github.com/hackoregon/team-budget-frontend) repository.
   * Team Budget's [Kanban](https://waffle.io/hackoregon/team-budget).
 * [Vision Docs, Hack Oregon Fall 2016](https://docs.google.com/document/d/1oK8JK1p0NqcT8pkShI7nh8RXnFa5MBmYCaE4405qwvw/edit)
+* [Budget Stories](https://docs.google.com/spreadsheets/d/18rLBlIb5IKklfY3vBx8FBAh_ZO3TItj6BHNZOglN0YU/).
 * [Budget Team Glossary](https://docs.google.com/document/d/1h4BUe2XtNmQx4Xkysy6whrT24q4hISPDJjSI3SXyEjs/edit)
 
 ## City of Portland Budget Information
