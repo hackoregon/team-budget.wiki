@@ -14,3 +14,4 @@ Welcome to the wiki for [Hack Oregon](http://www.hackoregon.org/)'s Portland Bud
   * [FY 2017-18 Budget Process Calendar](https://drive.google.com/drive/folders/0Byy4RAOeNM0yVnFXeXl5OXZTQXM)
   * City of Portland, Oregon: [FY 2016-17 Budget in Brief](https://www.portlandoregon.gov/cbo/article/584584)
   * City of Portland, Oregon: [FY 2015-16 Budget in Brief](https://www.portlandoregon.gov/cbo/article/538893)
+  * [What's Up In My Neighborhood?](https://www.portlandoregon.gov/cbo/30077): Find Capital Improvement Projects in your neighborhood!
