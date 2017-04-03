@@ -9,7 +9,7 @@ Welcome to the wiki for [Hack Oregon](http://www.hackoregon.org/)'s Portland Bud
 * [Budget Team Glossary](https://docs.google.com/document/d/1h4BUe2XtNmQx4Xkysy6whrT24q4hISPDJjSI3SXyEjs/)
 
 ## City of Portland Budget Information
-  * [City Budget 101](https://drive.google.com/drive/folders/0Byy4RAOeNM0yVnFXeXl5OXZTQXM): Shorthand overview of the organizing of Portland’s Budget
+  * [City Budget 101](https://drive.google.com/open?id=0ByHK34iBoA7FOTlvNTVKNWpJNk0): Shorthand overview of the organizing of Portland’s Budget
   * [Learn About the City's Budget Process](https://www.portlandoregon.gov/cbo/41961)
   * [FY 2017-18 Budget Process Calendar](https://drive.google.com/drive/folders/0Byy4RAOeNM0yVnFXeXl5OXZTQXM)
   * City of Portland, Oregon: [FY 2016-17 Budget in Brief](https://www.portlandoregon.gov/cbo/article/584584)
