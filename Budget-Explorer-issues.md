@@ -13,6 +13,7 @@ The [PDX Budget Explorer](https://github.com/hackoregon/team-budget/tree/master/
 1. Given a bureau and year, bar plot of program codes by amount.
 
 ## Completed work
+1. First draft of a line plot of 'Service Areas by Fiscal Year'.
 1. Add a progress indicator for the plots that require the `/history` endpoint, because those queries take a long time. See "[Progress indicators](https://shiny.rstudio.com/articles/progress.html)" for implementing a progress indicator.
 2. Implement "tabsets" or "navlist" in the UI with one tab per plot type, so that it is easy to add new plot types (see "[Application layout guide](https://shiny.rstudio.com/articles/layout-guide.html)"). The current single page can be the first tab. We need at least 3 more tabs for the plots defined in John Smith's [graphs-1.Rmd](https://github.com/smithjd/hack_or_budget/blob/master/graphs-1.Rmd).
 3. Enhance the R API to provide a function that returns all of the Budget History table. That new function is needed to support the plots specified in John Smith's [graphs-1.Rmd](https://github.com/smithjd/hack_or_budget/blob/master/graphs-1.Rmd).
