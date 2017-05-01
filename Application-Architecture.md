@@ -1,6 +1,8 @@
 The budget application has three layers:
 
-`Insert link to diagram here`
+![architecture diagram](https://github.com/jimtyhurst/team-budget/blob/architecture-diagram/docs/design/architecture.png)
+
+Dependencies between components exist is only one direction: The UI depends on the Web Service and the Web Service depends on the Database.
 
 ## Technology
 | Role  | Technology | Framework
