@@ -1,6 +1,6 @@
 ### Data
 * https://github.com/hackoregon/team-budget/blob/master/Data/DemoData-20170501.csv
-https://hackoregon.shinyapps.io/pdx-budget-explorer/
+* https://hackoregon.shinyapps.io/pdx-budget-explorer/
 ### Architecture
 * https://github.com/hackoregon/team-budget/wiki/Application-Architecture
 ### Web Service
