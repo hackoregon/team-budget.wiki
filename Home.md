@@ -3,6 +3,7 @@ Welcome to the wiki for [Hack Oregon](http://www.hackoregon.org/)'s Portland Bud
 ## Spring 2017
 * [[Meeting Notes]]
 * [[Minimum Viable Product for Spring 2017]]
+* [[Application Architecture]]
 * [[How to contribute to the project]]
 * [[Ideas for Buildathon stories]]
 * [Vision Docs, Hack Oregon Fall 2016](https://docs.google.com/document/d/1oK8JK1p0NqcT8pkShI7nh8RXnFa5MBmYCaE4405qwvw/)
